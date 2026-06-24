@@ -1,0 +1,6 @@
+{
+  "secret": "YOUR_SHARED_SECRET_HERE",
+  "tenant_id": "YOUR_TENANT_ID",
+  "jwt_url": "https://cloud-i18n.bytedance.net/auth/api/v1/jwt",
+  "base_url": "https://tiksearch.tiktok-row.net/openapi/v1"
+}

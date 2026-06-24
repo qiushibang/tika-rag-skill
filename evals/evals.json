@@ -1,0 +1,17 @@
+{
+  "skill_name": "tika-rag",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "nontt项目的poc业务联系人是谁？请通过 Tika 知识库检索后回答。",
+      "expected_output": "返回 nontt 项目的 POC 业务联系人信息，包含姓名、角色等具体信息，并附上来源文档链接",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我总结一下 EU合规对Non-TT 业务影响汇总 这个项目的主要内容",
+      "expected_output": "返回该项目的概要总结，涵盖 EU 合规要求、对 Non-TT 业务的具体影响等关键信息，并引用知识库文档",
+      "files": []
+    }
+  ]
+}
